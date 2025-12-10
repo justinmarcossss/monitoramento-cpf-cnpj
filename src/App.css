@@ -1,0 +1,411 @@
+/* Estilos globais modernos com profundidade e efeitos 3D */
+
+/* Efeitos de profundidade e sombras */
+.shadow-depth-1 {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.shadow-depth-2 {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-depth-3 {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.16), 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.shadow-depth-4 {
+  box-shadow: 0 16px 64px rgba(0, 0, 0, 0.2), 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* Efeitos 3D leves */
+.perspective-3d {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-3d:hover {
+  transform: translateY(-4px) rotateX(2deg) rotateY(2deg);
+}
+
+/* Efeito parallax para hero */
+.parallax-bg {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Animações suaves */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.5s ease-out;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out;
+}
+
+/* Estilos para botões premium */
+.btn-premium {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateZ(0);
+}
+
+.btn-premium:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 123, 255, 0.3);
+}
+
+.btn-premium:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Estilos para inputs premium */
+.input-premium {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.input-premium:focus {
+  border-color: #007BFF;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1);
+}
+
+/* Estilos para cards com blur e sombra */
+.card-blur {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 
+              0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+
+.card-blur-strong {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 16px 64px rgba(0, 0, 0, 0.4), 
+              0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+}
+
+/* Gradientes sutis para seções */
+.section-gradient {
+  background: linear-gradient(180deg, 
+    rgba(0, 27, 46, 0.95) 0%, 
+    rgba(0, 0, 0, 0.98) 100%);
+}
+
+.section-gradient-light {
+  background: linear-gradient(180deg, 
+    rgba(247, 249, 252, 0.02) 0%, 
+    rgba(0, 0, 0, 0.95) 100%);
+}
+
+/* Microinterações */
+.micro-interaction {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.micro-interaction:hover {
+  transform: scale(1.02);
+}
+
+.micro-interaction:active {
+  transform: scale(0.98);
+}
+
+/* Transições suaves entre etapas do quiz */
+.quiz-transition-enter {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.quiz-transition-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+}
+
+.quiz-transition-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.quiz-transition-exit-active {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+}
+
+/* Efeito de brilho sutil */
+.glow-effect {
+  position: relative;
+}
+
+.glow-effect::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(45deg, 
+    rgba(0, 123, 255, 0.3), 
+    rgba(0, 123, 255, 0.1), 
+    rgba(0, 123, 255, 0.3));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, 
+                linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glow-effect:hover::before {
+  opacity: 1;
+}
+
+/* Espaçamento baseado em grid de 8px */
+.grid-spacing-1 { margin: 8px; }
+.grid-spacing-2 { margin: 16px; }
+.grid-spacing-3 { margin: 24px; }
+.grid-spacing-4 { margin: 32px; }
+.grid-spacing-5 { margin: 40px; }
+.grid-spacing-6 { margin: 48px; }
+.grid-spacing-8 { margin: 64px; }
+
+/* Classes utilitárias para blur */
+.blur-sm-custom {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.blur-md-custom {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.blur-lg-custom {
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.blur-xl-custom {
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+}
+
+/* Efeitos de parallax */
+.parallax-layer-1 {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.parallax-layer-2 {
+  transform: translateZ(100px);
+  will-change: transform;
+}
+
+.parallax-layer-3 {
+  transform: translateZ(200px);
+  will-change: transform;
+}
+
+/* Animações de depth */
+@keyframes depthFloat {
+  0%, 100% {
+    transform: translateY(0) translateZ(0);
+  }
+  50% {
+    transform: translateY(-10px) translateZ(20px);
+  }
+}
+
+.animate-depth-float {
+  animation: depthFloat 6s ease-in-out infinite;
+}
+
+/* Sombras personalizadas com profundidade */
+.shadow-glow-blue {
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.3),
+              0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-glow-blue-lg {
+  box-shadow: 0 0 40px rgba(0, 123, 255, 0.4),
+              0 16px 64px rgba(0, 0, 0, 0.4);
+}
+
+/* Separadores visuais profissionais */
+.section-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.1) 20%, 
+    rgba(255, 255, 255, 0.2) 50%, 
+    rgba(255, 255, 255, 0.1) 80%, 
+    transparent 100%);
+  margin: 64px 0;
+}
+
+.section-divider::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(0, 123, 255, 0.5);
+  box-shadow: 0 0 12px rgba(0, 123, 255, 0.5);
+}
+
+/* Gradientes estilo Antigravity (Google) */
+.gradient-antigravity {
+  background: linear-gradient(135deg, 
+    rgba(0, 27, 46, 0.98) 0%,
+    rgba(0, 0, 0, 0.95) 25%,
+    rgba(0, 27, 46, 0.97) 50%,
+    rgba(0, 0, 0, 0.96) 75%,
+    rgba(0, 27, 46, 0.98) 100%);
+}
+
+.gradient-antigravity-light {
+  background: linear-gradient(135deg, 
+    rgba(247, 249, 252, 0.03) 0%,
+    rgba(0, 0, 0, 0.94) 25%,
+    rgba(247, 249, 252, 0.02) 50%,
+    rgba(0, 0, 0, 0.95) 75%,
+    rgba(247, 249, 252, 0.03) 100%);
+}
+
+/* Depth layering */
+.depth-layer-1 {
+  transform: translateZ(0);
+  z-index: 1;
+}
+
+.depth-layer-2 {
+  transform: translateZ(50px);
+  z-index: 2;
+}
+
+.depth-layer-3 {
+  transform: translateZ(100px);
+  z-index: 3;
+}
+
+/* Efeito 3D com camadas */
+.layer-3d {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.layer-3d-item {
+  transform: translateZ(0);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.layer-3d-item:hover {
+  transform: translateZ(20px) translateY(-4px);
+}
+
+/* Fade-in com escala */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-fade-in-scale {
+  animation: fadeInScale 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Glow sutil para headlines */
+.headline-glow {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.1),
+               0 0 40px rgba(0, 123, 255, 0.1);
+}
+
+/* Responsividade melhorada */
+@media (max-width: 768px) {
+  .card-3d:hover {
+    transform: translateY(-2px);
+  }
+  
+  .btn-premium:hover {
+    transform: translateY(-1px);
+  }
+  
+  .layer-3d-item:hover {
+    transform: translateZ(10px) translateY(-2px);
+  }
+}
+
